@@ -1,0 +1,72 @@
+import { Color } from "./base"
+import palette from "./palette"
+
+// Standard Colors
+fn Black(text: any) string {
+    return Color([palette.fgBlack]).format(text)
+}
+
+fn Red(text: any) string {
+    return Color([palette.fgRed]).format(text)
+}
+
+fn Green(text: any) string {
+    return Color([palette.fgGreen]).format(text)
+}
+
+fn Yellow(text: any) string {
+    return Color([palette.fgYellow]).format(text)
+}
+
+fn Blue(text: any) string {
+    return Color([palette.fgBlue]).format(text)
+}
+
+fn Magenta(text: any) string {
+    return Color([palette.fgMagenta]).format(text)
+}
+
+fn Cyan(text: any) string {
+    return Color([palette.fgCyan]).format(text)
+}
+
+fn White(text: any) string {
+    return Color([palette.fgWhite]).format(text)
+}
+
+// High-intensity colors
+fn HiBlack(text: any) string {
+    return Color([palette.fgHiBlack]).format(text)
+}
+
+fn HiRed(text: any) string {
+    return Color([palette.fgHiRed]).format(text)
+}
+
+fn HiGreen(text: any) string {
+    return Color([palette.fgHiGreen]).format(text)
+}
+
+fn HiYellow(text: any) string {
+    return Color([palette.fgHiYellow]).format(text)
+}
+
+fn HiBlue(text: any) string {
+    return Color([palette.fgHiBlue]).format(text)
+}
+
+fn HiMagenta(text: any) string {
+    return Color([palette.fgHiMagenta]).format(text)
+}
+
+fn HiCyan(text: any) string {
+    return Color([palette.fgHiCyan]).format(text)
+}
+
+fn HiWhite(text: any) string {
+    return Color([palette.fgHiWhite]).format(text)
+}
+
+fn Custom(text: any, colors: []int) string {
+    return Color(colors).format(text)
+}

@@ -1,0 +1,28 @@
+import palette from "./palette"
+
+struct Color {
+    params: []int
+}
+
+impl Color {
+    fn init(self: Color, params: []int) Color {
+        self.params = params
+        return self
+    }
+
+    fn __format__(self: Color) string {
+        let f = ""
+        for param in self.params {
+            if f == "" {
+                f = string(param)
+                continue
+            }
+            f = f + ";" + string(param)
+        }
+        return palette.escape + "[" + f + "m"
+    }
+
+    fn format(self: Color, text: string) string {
+        return self.__format__() + text + palette.escape + "[" + string(palette.reset) + "m"
+    }
+}
